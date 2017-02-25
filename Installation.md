@@ -65,3 +65,9 @@ sudo raspi-config
 ## Setting up internet sharing with Mac's Wifi
 
 https://galem.wordpress.com/2014/10/14/configuring-the-raspberry-pi-to-share-a-macs-internet-connection/
+
+## Setting up Pd on RPi
+
+http://log.liminastudio.com/programming/running-puredata-on-the-raspberry-pi
+
+http://www.fredrikolofsson.com/f0blog/?q=node/630
