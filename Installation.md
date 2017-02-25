@@ -1,0 +1,61 @@
+# Installing on a Raspberry Pi
+
+This is unfortunately way more painful than I wish it had to be, but anyways...
+
+As of 2/25/17, these instructions were the best:
+
+https://gist.github.com/celeryclub/8f74c76a641310462ab3
+
+For posterity, in case that gist goes missing...
+
+I recommend starting with Jessie for development projects. Jessie Lite doesn't include the build tools that most projects require. It's easier to just start with them in place rather than spend a lot of time installing things.
+
+Download the latest Raspbian image from https://www.raspberrypi.org/downloads/raspbian/.
+
+Insert your SD card and determine where it's mounted.
+
+```sh
+diskutil list
+```
+
+Find the one that matches your SD card and unmount it.
+
+```sh
+diskutil unmountDisk [path to disk, e.g. "/dev/disk1"]
+```
+
+Burn the image to your SD card. This can take several minutes.
+
+```sh
+sudo dd bs=1m if=[path to img file, e.g. "2017-01-11-raspbian-jessie.img"] of=[path to disk]
+```
+
+Enable SSH.
+
+```sh
+# This command doesn't actually work for some reason. You have to create this separately and move it here.
+touch [path to disk]/ssh
+```
+
+Eject your SD card.
+
+```sh
+diskutil eject [path to disk]
+```
+
+Connect the Raspberry Pi to your Mac via an ethernet cable and turn on internet sharing to ethernet.
+
+Copy your public SSH key the the Pi.
+
+```sh
+cat ~/.ssh/id_rsa.pub | ssh pi@raspberrypi.local "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+# From https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server
+```
+
+Then set up basic configuration.
+
+```sh
+ssh pi@raspberrypi.local
+
+sudo raspi-config
+```
