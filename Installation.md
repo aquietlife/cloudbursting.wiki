@@ -1,5 +1,7 @@
 # Installing on a Raspberry Pi
 
+## Installing Raspian with SSH Enabled
+
 This is unfortunately way more painful than I wish it had to be, but anyways...
 
 As of 2/25/17, these instructions were the best:
@@ -59,3 +61,7 @@ ssh pi@raspberrypi.local
 
 sudo raspi-config
 ```
+
+## Setting up internet sharing with Mac's Wifi
+
+https://galem.wordpress.com/2014/10/14/configuring-the-raspberry-pi-to-share-a-macs-internet-connection/
