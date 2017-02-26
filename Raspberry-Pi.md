@@ -71,3 +71,17 @@ https://galem.wordpress.com/2014/10/14/configuring-the-raspberry-pi-to-share-a-m
 http://log.liminastudio.com/programming/running-puredata-on-the-raspberry-pi
 
 http://www.fredrikolofsson.com/f0blog/?q=node/630
+
+## Running patch on RPi
+
+```pd -stderr -nogui -verbose -audiodev 4 ~/Documents/cloudbursting/pd/cloudbursting-rpi.pd```
+
+## Auto starting patch
+
+Add the following line to the /etc/rc.local file:
+
+```pd -stderr -nogui -verbose -audiodev 4 /home/pi/Documents/cloudbursting/pd/cloudbursting-rpi.pd &```
+
+Note the ampersand: https://www.raspberrypi.org/documentation/linux/usage/rc-local.md
+
+```sudo vi /etc/rc.local```
