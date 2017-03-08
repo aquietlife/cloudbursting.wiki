@@ -85,3 +85,13 @@ Add the following line to the /etc/rc.local file:
 Note the ampersand: https://www.raspberrypi.org/documentation/linux/usage/rc-local.md
 
 ```sudo vi /etc/rc.local```
+
+## References
+
+On passing values via CLI:
+
+http://forum.pdpatchrepo.info/topic/5497/how-to-pass-a-variable-in-to-puredata
+
+http://forum.pdpatchrepo.info/topic/5724/dollar-signs-in-objects-and-messages
+
+http://forum.pdpatchrepo.info/topic/4020/constructing-a-parameter-list-for-soundfiler/4
