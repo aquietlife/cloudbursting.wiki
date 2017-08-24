@@ -86,6 +86,10 @@ Note the ampersand: https://www.raspberrypi.org/documentation/linux/usage/rc-loc
 
 ```sudo vi /etc/rc.local```
 
+## GPIO
+
+https://learn.sparkfun.com/tutorials/raspberry-gpio
+
 ## References
 
 On passing values via CLI:
