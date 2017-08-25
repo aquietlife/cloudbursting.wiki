@@ -68,6 +68,8 @@ https://galem.wordpress.com/2014/10/14/configuring-the-raspberry-pi-to-share-a-m
 
 ## Setting up Pd on RPi
 
+`sudo apt-get install pd-comport`
+
 http://log.liminastudio.com/programming/running-puredata-on-the-raspberry-pi
 
 http://www.fredrikolofsson.com/f0blog/?q=node/630
