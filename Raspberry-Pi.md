@@ -74,6 +74,10 @@ http://log.liminastudio.com/programming/running-puredata-on-the-raspberry-pi
 
 http://www.fredrikolofsson.com/f0blog/?q=node/630
 
+## Setting up VNC
+
+https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
+
 ## Running patch on RPi
 
 ```pd -stderr -nogui -verbose -audiodev 4 ~/Documents/cloudbursting/pd/cloudbursting-rpi.pd```
