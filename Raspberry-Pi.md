@@ -82,7 +82,12 @@ then run tightvncserver:
 
 `tightvncserver`
 
+set up your password then vnc into your raspberry pi:
+
+`vnc://raspberrypi.local:5901`
+
 https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
+
 
 ## Running patch on RPi
 
