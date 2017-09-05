@@ -76,6 +76,12 @@ http://www.fredrikolofsson.com/f0blog/?q=node/630
 
 ## Setting up VNC
 
+`sudo apt-get install tightvncserver`
+
+then run tightvncserver:
+
+`tightvncserver`
+
 https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
 
 ## Running patch on RPi
