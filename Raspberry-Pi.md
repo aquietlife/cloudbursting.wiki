@@ -89,6 +89,15 @@ set up your password then vnc into your raspberry pi:
 https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
 
 
+## Install VIM
+
+`sudo apt-get install vim`
+
+----
+
+
+
+
 ## Running patch on RPi
 
 ```pd -stderr -nogui -verbose -audiodev 4 ~/Documents/cloudbursting/pd/cloudbursting-rpi.pd```
