@@ -95,6 +95,25 @@ https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
 
 ----
 
+## Instructions to get things working:
+
+
+## Startup tightvncserver for debugging
+
+`tightvncserver`
+
+## Run OSC server in python
+
+`python cloudbursting/rpi/gpio-osc.py `
+
+## Load up PD
+
+`pd -audiodev 4 cloudbursting/rpi/cloudbursting.pd`
+
+miyu.wav should auto load and you should be good to go!
+
+
+# Old, clean up
 
 
 
