@@ -125,7 +125,11 @@ miyu.wav should auto load and you should be good to go!
 
 Add the following line to the /etc/rc.local file:
 
-```pd -stderr -nogui -verbose -audiodev 4 /home/pi/Documents/cloudbursting/pd/cloudbursting-rpi.pd &```
+`python cloudbursting/rpi/gpio-osc.py &`
+
+`pd -audiodev 4 -nogui -stderr cloudbursting/rpi/cloudbursting.pd &`
+
+Above the exit 0 line
 
 Note the ampersand: https://www.raspberrypi.org/documentation/linux/usage/rc-local.md
 
