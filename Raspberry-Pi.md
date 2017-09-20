@@ -74,6 +74,10 @@ http://log.liminastudio.com/programming/running-puredata-on-the-raspberry-pi
 
 http://www.fredrikolofsson.com/f0blog/?q=node/630
 
+https://github.com/alx-s/RPi_tutorials/tree/master/OSC_python-pd
+
+``
+
 ## Setting up VNC
 
 `sudo apt-get install tightvncserver`
