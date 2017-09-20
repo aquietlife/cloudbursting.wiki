@@ -78,6 +78,45 @@ https://github.com/alx-s/RPi_tutorials/tree/master/OSC_python-pd
 
 ``
 
+
+
+----
+
+## Instructions to get things working:
+
+### Get vim for debugging
+
+`sudo apt-get install vim`
+
+### Get Pd
+
+`git clone git://github.com/umlaeute/pd-iemnet.git`
+
+`cd pd-iemnet`
+
+`make`
+
+`sudo make install`
+
+### Get library to manage OSC
+
+`wget http://puredata.info/downloads/osc/releases/0.1/OSC-0.1.tar.gz`
+
+`tar -xzvf OSC-0.1.tar.gz`
+
+`cd OSC-0.1/`
+
+`make`
+
+`sudo make install`
+
+### Get Repo
+
+`git clone https://github.com/aquietlife/cloudbursting/`
+
+
+## Startup tightvncserver for debugging
+
 ## Setting up VNC
 
 `sudo apt-get install tightvncserver`
@@ -92,19 +131,9 @@ set up your password then vnc into your raspberry pi:
 
 https://smittytone.wordpress.com/2016/03/02/mac_remote_desktop_pi/
 
+### Check alsamixer that USB mic/speaker work
 
-## Install VIM
-
-`sudo apt-get install vim`
-
-----
-
-## Instructions to get things working:
-
-
-## Startup tightvncserver for debugging
-
-`tightvncserver`
+`alsamixer`
 
 ## Run OSC server in python
 
