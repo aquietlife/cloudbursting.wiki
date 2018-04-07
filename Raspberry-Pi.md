@@ -189,3 +189,9 @@ http://forum.pdpatchrepo.info/topic/4020/constructing-a-parameter-list-for-sound
 Misc: 
 
 https://puredata.info/downloads/pd-extended-0-43-3-on-raspberry-pi-raspbian-wheezy-armhf
+
+Setting up boot scripts:
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=70520
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=162994
